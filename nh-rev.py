@@ -156,7 +156,7 @@ def home():
 
     return json_response({
         "success": True,
-        "name": "NH Live TV Browser API",
+        "name": "BLESS TV API",
         "version": "1.0",
         "method": "GET",
         "endpoints": {
