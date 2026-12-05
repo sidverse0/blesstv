@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "nh-rev.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/nh-rev.py" }
+  ]
+}
